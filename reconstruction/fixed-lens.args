@@ -1,0 +1,4 @@
+--single-camera
+--feature-size=2400
+--dense-size=1600
+--threads=8
